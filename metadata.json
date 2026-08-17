@@ -1,0 +1,8 @@
+{
+  "name": "Student Performance Analysis",
+  "description": "Comprehensive Student Performance Analysis system with subject breakdown, risk assessment, trend tracking, and AI-powered academic insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
